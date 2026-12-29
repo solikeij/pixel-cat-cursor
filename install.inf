@@ -1,0 +1,48 @@
+[Version]
+signature="$CHICAGO$"
+
+[DefaultInstall]
+CopyFiles = Scheme.Cur
+AddReg    = Scheme.Reg
+
+[DestinationDirs]
+Scheme.Cur = 10,"%CUR_DIR%"
+
+[Scheme.Reg]
+HKCU,"Control Panel\Cursors\Schemes","%SCHEME_NAME%",,"%10%\%CUR_DIR%\%pointer%,%10%\%CUR_DIR%\%help%,%10%\%CUR_DIR%\%work%,%10%\%CUR_DIR%\%busy%,%10%\%CUR_DIR%\%cross%,%10%\%CUR_DIR%\%Text%,%10%\%CUR_DIR%\%Hand%,%10%\%CUR_DIR%\%unavailiable%,%10%\%CUR_DIR%\%Vert%,%10%\%CUR_DIR%\%Horz%,%10%\%CUR_DIR%\%Dgn1%,%10%\%CUR_DIR%\%Dgn2%,%10%\%CUR_DIR%\%move%,%10%\%CUR_DIR%\%alternate%,%10%\%CUR_DIR%\%link%"
+
+[Scheme.Cur]
+"cursors\cat_normal.ani"
+"cursors\cat_help.ani"
+"cursors\cat_working.ani"
+"cursors\cat_busy.ani"
+"cursors\cat_precision.cur"
+"cursors\cat_text.ani"
+"cursors\cat_pen.ani"
+"cursors\cat_unavailable.ani"
+"cursors\cat_ns.ani"
+"cursors\cat_ew.ani"
+"cursors\cat_nwse.ani"
+"cursors\cat_nesw.ani"
+"cursors\cat_move.ani"
+"cursors\cat_alt.ani"
+"cursors\cat_link.ani"
+
+[Strings]
+CUR_DIR       = "Cursors\PixelCat"
+SCHEME_NAME   = "Pixel Cat"
+pointer       = "cat_normal.ani"
+help          = "cat_help.ani"
+work          = "cat_working.ani"
+busy          = "cat_busy.ani"
+cross         = "cat_precision.cur"
+text          = "cat_text.ani"
+hand          = "cat_pen.ani"
+unavailiable  = "cat_unavailable.ani"
+vert          = "cat_ns.ani"
+horz          = "cat_ew.ani"
+dgn1          = "cat_nwse.ani"
+dgn2          = "cat_nesw.ani"
+move          = "cat_move.ani"
+alternate     = "cat_alt.ani"
+link          = "cat_link.ani"

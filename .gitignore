@@ -1,0 +1,17 @@
+# Local machine shortcuts & runtime logs
+*.lnk
+watcher.log
+paths.txt
+backup-cursors.json
+
+# Compiled watcher binary (auto-compiled from watcher/PixelCatWatcher.cs by scripts/apply-cursor.ps1)
+watcher/PixelCatWatcher.exe
+
+# Video build intermediates
+brag-output/work/
+brag-output-*/work/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
