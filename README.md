@@ -5,9 +5,9 @@
 **46 animated 3D voxel pixel-art cursors + a zero-dependency live Windows tray watcher.**  
 Chases a glowing red laser dot, walks & gallops by speed, turns smoothly in 3D, slaps clicks, hauls drags, tumbles on scroll, curls up to sleep when idle, and collapses dizzy when spun in circles.
 
-[![Watch Pixel Cat 3D Launch Video](brag-output/brag.jpg)](brag-output/brag.mp4)
+[![Pixel Cat 3D Animated Showcase](preview/demo.gif)](https://drive.google.com/file/d/1SaMAtfomk2fDnD7U4s6z8MxWfaqtmOtn/view?usp=sharing)
 
-> **[Watch the 24s Showcase Video (`brag-output/brag.mp4`)](brag-output/brag.mp4)** · **[Open Interactive Local Preview (`preview.html`)](preview.html)**
+> **[Watch Full HD Demo Video with Audio (Google Drive)](https://drive.google.com/file/d/1SaMAtfomk2fDnD7U4s6z8MxWfaqtmOtn/view?usp=sharing)** · **[Open Interactive Local Preview (`preview.html`)](preview.html)**
 
 </div>
 
@@ -218,7 +218,7 @@ pixel-cat-cursor/
 │   ├── apply-cursor.ps1      # 1-command installer, backup, registry setup & watcher launcher
 │   ├── restore-cursor.ps1    # 1-command safe restore & watcher shutdown
 │   └── build-cursors.mjs     # Zero-dependency Node.js procedural 3D voxel cursor generator
-├── preview/                  # Sprite sheets & showcase previews (dark/light)
+├── preview/                  # Animated demo GIF (demo.gif) & sprite sheets (dark/light)
 ├── brag-output/              # Launch video (brag.mp4), poster (brag.jpg), storyboard & copy
 ├── install.inf               # Optional static-only Windows INF cursor scheme installer
 ├── preview.html              # Self-contained animated browser preview of all 46 cursors
